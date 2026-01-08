@@ -9,7 +9,7 @@ def load_img(path):
 img_idle  = load_img("img_idle.jpeg")
 img_one   = load_img("img_one.jpeg")
 img_thumb = load_img("img_thumb.jpeg")
-img_think = load_img("img_think.jpecg")
+img_think = load_img("img_think.jpeg")
 
 mp_hands = mp.solutions.hands
 mp_face  = mp.solutions.face_mesh
